@@ -1,14 +1,18 @@
 <p align="center">
   <a href="https://github.com/Sky01-demon">
-    <img src="assets/banner.svg" alt="Sky — RPA × Agent 自动化工程师。把重复流程，变成可靠系统。" width="100%">
+    <img src="assets/banner-neon.svg" alt="SKY — RPA × Agent 自动化工程师。把重复流程，变成可靠系统。" width="100%">
   </a>
+</p>
+
+<p align="center">
+  <img src="assets/marquee-neon.svg" alt="技术关键词：Python、TypeScript、SQL、RPA、AI Agent、Automation、FastAPI、MCP、RAG、Playwright、UIA、Tauri 2、Coze、n8n、Local-first、Open Source" width="100%">
 </p>
 
 你好，我是 **Sky**（[@Sky01-demon](https://github.com/Sky01-demon)），一名 **RPA × Agent 自动化工程师**，工程审计本科在读。  
 我喜欢把重复、琐碎、容易出错的流程，做成**稳定、可验证、可复用**的自动化系统。
 
 <p align="center">
-  <img src="assets/metrics.svg" alt="实战数据：300+ RPA 自动化程序、20+ 智能体设计与落地、30+ 次企业自动化辅导、4 个已合并开源 PR" width="100%">
+  <img src="assets/metrics-neon.svg" alt="实战数据：300+ RPA 自动化程序、20+ 智能体设计与落地、30+ 次企业自动化辅导、4 个已合并开源 PR" width="100%">
 </p>
 
 ## 🧭 关于我
@@ -25,17 +29,17 @@
 ## 🚀 代表项目
 
 <p align="center">
-  <a href="https://github.com/Sky01-demon/DictaScript"><img src="assets/project-dictascript.svg" alt="DictaScript — 本地优先的 Windows 自动化流程平台" width="48.8%"></a>
-  <a href="https://github.com/Sky01-demon/DictaScript-VoiceAssistant"><img src="assets/project-voice.svg" alt="DictaScript 语音助手 — 本地优先的 Windows 语音与文字桌面助手" width="48.8%"></a>
+  <a href="https://github.com/Sky01-demon/DictaScript"><img src="assets/project-dictascript-neon.svg" alt="DictaScript — 本地优先的 Windows 自动化流程平台" width="48.8%"></a>
+  <a href="https://github.com/Sky01-demon/DictaScript-VoiceAssistant"><img src="assets/project-voice-neon.svg" alt="DictaScript 语音助手 — 本地优先的 Windows 语音与文字桌面助手" width="48.8%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sky01-demon/Free-RPA"><img src="assets/project-free-rpa.svg" alt="Free-RPA — 免费的可视化 RPA 平台" width="48.8%"></a>
-  <a href="https://sky01-demon.github.io/huoren-tujian/"><img src="assets/project-huoren.svg" alt="活人图鉴 — 由真实数据实时计算的人格图鉴" width="48.8%"></a>
+  <a href="https://github.com/Sky01-demon/Free-RPA"><img src="assets/project-free-rpa-neon.svg" alt="Free-RPA — 免费的可视化 RPA 平台" width="48.8%"></a>
+  <a href="https://sky01-demon.github.io/huoren-tujian/"><img src="assets/project-huoren-neon.svg" alt="活人图鉴 — 由真实数据实时计算的人格图鉴" width="48.8%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Silicon-Based-Latent-Space/dsh-enhance-silicon-based"><img src="assets/project-dsh-enhance.svg" alt="dsh-enhance-silicon-based — 更好的 DSH · 硅基：面向 DeepSeek Harness 的界面与功能增强插件集" width="100%"></a>
+  <a href="https://github.com/Silicon-Based-Latent-Space/dsh-enhance-silicon-based"><img src="assets/project-dsh-enhance-neon.svg" alt="dsh-enhance-silicon-based — 更好的 DSH · 硅基：面向 DeepSeek Harness 的界面与功能增强插件集" width="100%"></a>
 </p>
 
 <details>
@@ -61,15 +65,15 @@
 工作之外，我也喜欢用 **灵光** 做点好玩的：下面三个都是从一句话开始、持续迭代的 AI 闪应用小游戏，点卡片就能直接试玩。
 
 <p align="center">
-  <a href="https://www.lingguang.com/share/FLASH_APP-21127256-4f30-44d5-8cad-269b3e48cbae11"><img src="assets/game-fangjie.svg" alt="方界星海 — 一款原创方块科幻探索游戏：采集、建造、合成燃料，驾驶飞船横跨星海。" width="100%"></a>
+  <a href="https://www.lingguang.com/share/FLASH_APP-21127256-4f30-44d5-8cad-269b3e48cbae11"><img src="assets/game-fangjie-neon.svg" alt="方界星海 — 一款原创方块科幻探索游戏：采集、建造、合成燃料，驾驶飞船横跨星海。" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://www.lingguang.com/share/FLASH_APP-1e034dc5-cece-475c-85fa-6df0b274c53011"><img src="assets/game-feixing.svg" alt="飞行汽车 · 天际之旅 — 驾驶 AERO GT 在黄昏公路、霓虹城与环线上加速、超车、升空与磁吸壁行，追逐逃逸目标，与全服玩家同场竞技。" width="100%"></a>
+  <a href="https://www.lingguang.com/share/FLASH_APP-1e034dc5-cece-475c-85fa-6df0b274c53011"><img src="assets/game-feixing-neon.svg" alt="飞行汽车 · 天际之旅 — 驾驶 AERO GT 在黄昏公路、霓虹城与环线上加速、超车、升空与磁吸壁行，追逐逃逸目标，与全服玩家同场竞技。" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://www.lingguang.com/share/FLASH_APP-e69af98e-0f2c-46bf-9001-13f0f9d81a1c11"><img src="assets/game-moli.svg" alt="墨里镇 — 中式小镇模拟：菜场、医馆、学堂各安其位，日子按真实的作息与花费往下走。" width="100%"></a>
+  <a href="https://www.lingguang.com/share/FLASH_APP-e69af98e-0f2c-46bf-9001-13f0f9d81a1c11"><img src="assets/game-moli-neon.svg" alt="墨里镇 — 中式小镇模拟：菜场、医馆、学堂各安其位，日子按真实的作息与花费往下走。" width="100%"></a>
 </p>
 
 ## 🧰 技术栈

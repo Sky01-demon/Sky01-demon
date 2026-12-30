@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300" fill="none" role="img" aria-labelledby="cardTitle cardDesc">
+<title id="cardTitle">DictaScript — 01 / RPA PLATFORM</title>
+<desc id="cardDesc">本地优先的 Windows 自动化流程平台：可视化编排、 桌面与浏览器自动化、AI 助手，一键导出独立机器人。 技术栈：Python · TypeScript · Tauri 2 · Apache-2.0。</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="560" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#060916"/><stop offset="0.55" stop-color="#080C1C"/><stop offset="1" stop-color="#0C1028"/></linearGradient>
+  <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(560 0) scale(330 260)"><stop stop-color="#22F3FF" stop-opacity="0.36"/><stop offset="1" stop-color="#22F3FF" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(20 310) scale(260 210)"><stop stop-color="#4F7CFF" stop-opacity="0.22"/><stop offset="1" stop-color="#4F7CFF" stop-opacity="0"/></radialGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="560" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#22F3FF" stop-opacity="0.95"/><stop offset="0.32" stop-color="#4F7CFF" stop-opacity="0.62"/><stop offset="0.7" stop-color="#2A3560" stop-opacity="0.8"/><stop offset="1" stop-color="#1A2142" stop-opacity="0.55"/></linearGradient>
+  <linearGradient id="titleGrad" x1="28" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset="0.65" stop-color="#FFFFFF"/><stop offset="1" stop-color="#22F3FF"/></linearGradient>
+  <linearGradient id="beam" x1="560" y1="0" x2="420" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF" stop-opacity="0.09"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+  <linearGradient id="lineGrad" x1="28" y1="0" x2="532" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#22F3FF" stop-opacity="0.62"/><stop offset="0.6" stop-color="#24305A" stop-opacity="0.65"/><stop offset="1" stop-color="#24305A" stop-opacity="0"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#8798FF" stroke-opacity="0.10" stroke-width="1"/></pattern>
+  <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9FB4FF" fill-opacity="0.16"/></pattern>
+  <pattern id="scan" width="8" height="4" patternUnits="userSpaceOnUse"><rect width="8" height="1" fill="#FFFFFF" fill-opacity="0.04"/></pattern>
+  <filter id="titleGlow" x="-20%" y="-30%" width="140%" height="160%"><feDropShadow dx="0" dy="0" stdDeviation="4.5" flood-color="#22F3FF" flood-opacity="0.6"/></filter>
+  <filter id="glowSmall" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="cardClip"><rect width="560" height="300" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#cardClip)">
+  <rect width="560" height="300" fill="url(#bg)"/>
+  <rect width="560" height="300" fill="url(#grid)"/>
+  <rect width="560" height="300" fill="url(#dots)" opacity="0.7"/>
+  <rect width="560" height="300" fill="url(#glowA)"/>
+  <rect width="560" height="300" fill="url(#glowB)"/>
+  <polygon points="360,0 560,0 560,70 300,300 240,300 520,70 320,70" fill="url(#beam)"/>
+  <text x="546" y="294" text-anchor="end" font-family="'Bahnschrift','DIN Alternate','Segoe UI','Microsoft YaHei',sans-serif" font-size="156" font-weight="700" fill="none" stroke="#22F3FF" stroke-opacity="0.13" stroke-width="2" letter-spacing="-6">01</text>
+  <rect width="560" height="300" fill="url(#scan)"/>
+</g>
+<rect x="0.75" y="0.75" width="558.5" height="298.5" rx="21.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+<g stroke="#22F3FF" stroke-opacity="0.62" stroke-width="1.4" stroke-linecap="round">
+  <path d="M18 42V18H42"/><path d="M542 258V282H518"/>
+</g>
+<rect x="28" y="39" width="18" height="3" rx="1.5" fill="#22F3FF" filter="url(#glowSmall)"/>
+<text x="54" y="46" font-family="'Bahnschrift','DIN Alternate','Segoe UI','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="700" fill="#22F3FF" letter-spacing="1.8">01 / RPA PLATFORM</text>
+<rect x="472" y="25" width="62" height="28" rx="14" fill="#22F3FF" fill-opacity="0.13" stroke="#22F3FF" stroke-opacity="0.8" stroke-width="1.1"/>
+<circle cx="485" cy="39" r="2.8" fill="#22F3FF" filter="url(#glowSmall)"><animate attributeName="opacity" values="1;0.25;1" dur="2.35s" repeatCount="indefinite"/></circle>
+<text x="494" y="43.4" font-family="'Bahnschrift','DIN Alternate','Segoe UI','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="700" fill="#22F3FF" letter-spacing="0.7">v0.9.0</text>
+<text x="28" y="94" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="32" font-weight="800" fill="url(#titleGrad)" filter="url(#titleGlow)">DictaScript</text>
+<text x="28" y="134" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="17.5" font-weight="400" fill="#BAC5E5">本地优先的 Windows 自动化流程平台：可视化编排、</text><text x="28" y="162" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="17.5" font-weight="400" fill="#BAC5E5">桌面与浏览器自动化、AI 助手，一键导出独立机器人。</text>
+<rect x="28" y="182" width="99" height="30" rx="15" fill="#22F3FF" fill-opacity="0.10" stroke="#22F3FF" stroke-opacity="0.48" stroke-width="1"/><circle cx="42" cy="197" r="2.7" fill="#22F3FF" filter="url(#glowSmall)"/><text x="51" y="201.5" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="12.5" font-weight="600" fill="#EDF2FF">可视化编排</text><rect x="135" y="182" width="133" height="30" rx="15" fill="#22F3FF" fill-opacity="0.10" stroke="#22F3FF" stroke-opacity="0.48" stroke-width="1"/><circle cx="149" cy="197" r="2.7" fill="#22F3FF" filter="url(#glowSmall)"/><text x="158" y="201.5" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="12.5" font-weight="600" fill="#EDF2FF">UIA / Playwright</text><rect x="276" y="182" width="112" height="30" rx="15" fill="#22F3FF" fill-opacity="0.10" stroke="#22F3FF" stroke-opacity="0.48" stroke-width="1"/><circle cx="290" cy="197" r="2.7" fill="#22F3FF" filter="url(#glowSmall)"/><text x="299" y="201.5" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="12.5" font-weight="600" fill="#EDF2FF">导出独立 EXE</text>
+<path d="M28 232H532" stroke="url(#lineGrad)" stroke-width="1"/>
+<text x="28" y="264" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="12.5" font-weight="400" fill="#8994B8">Python · TypeScript · Tauri 2 · Apache-2.0</text>
+<text x="532" y="264" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="13.5" font-weight="700" fill="#22F3FF" text-anchor="end" filter="url(#glowSmall)">查看项目 →</text>
+</svg>

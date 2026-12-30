@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300" fill="none" role="img" aria-labelledby="cardTitle cardDesc">
+<title id="cardTitle">Free-RPA — 03 / FREE RPA</title>
+<desc id="cardDesc">免费的可视化 RPA 平台：定时任务、浏览器元素拾取， 以及可独立运行、便于分发的 EXE 导出。 技术栈：TypeScript · Electron · MIT。</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="560" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#060916"/><stop offset="0.55" stop-color="#080C1C"/><stop offset="1" stop-color="#0C1028"/></linearGradient>
+  <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(560 0) scale(330 260)"><stop stop-color="#B6FF4D" stop-opacity="0.36"/><stop offset="1" stop-color="#B6FF4D" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(20 310) scale(260 210)"><stop stop-color="#2EE6A6" stop-opacity="0.22"/><stop offset="1" stop-color="#2EE6A6" stop-opacity="0"/></radialGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="560" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#B6FF4D" stop-opacity="0.95"/><stop offset="0.32" stop-color="#2EE6A6" stop-opacity="0.62"/><stop offset="0.7" stop-color="#2A3560" stop-opacity="0.8"/><stop offset="1" stop-color="#1A2142" stop-opacity="0.55"/></linearGradient>
+  <linearGradient id="titleGrad" x1="28" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF"/><stop offset="0.65" stop-color="#FFFFFF"/><stop offset="1" stop-color="#B6FF4D"/></linearGradient>
+  <linearGradient id="beam" x1="560" y1="0" x2="420" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF" stop-opacity="0.09"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+  <linearGradient id="lineGrad" x1="28" y1="0" x2="532" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#B6FF4D" stop-opacity="0.62"/><stop offset="0.6" stop-color="#24305A" stop-opacity="0.65"/><stop offset="1" stop-color="#24305A" stop-opacity="0"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#8798FF" stroke-opacity="0.10" stroke-width="1"/></pattern>
+  <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9FB4FF" fill-opacity="0.16"/></pattern>
+  <pattern id="scan" width="8" height="4" patternUnits="userSpaceOnUse"><rect width="8" height="1" fill="#FFFFFF" fill-opacity="0.04"/></pattern>
+  <filter id="titleGlow" x="-20%" y="-30%" width="140%" height="160%"><feDropShadow dx="0" dy="0" stdDeviation="4.5" flood-color="#B6FF4D" flood-opacity="0.6"/></filter>
+  <filter id="glowSmall" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="cardClip"><rect width="560" height="300" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#cardClip)">
+  <rect width="560" height="300" fill="url(#bg)"/>
+  <rect width="560" height="300" fill="url(#grid)"/>
+  <rect width="560" height="300" fill="url(#dots)" opacity="0.7"/>
+  <rect width="560" height="300" fill="url(#glowA)"/>
+  <rect width="560" height="300" fill="url(#glowB)"/>
+  <polygon points="360,0 560,0 560,70 300,300 240,300 520,70 320,70" fill="url(#beam)"/>
+  <text x="546" y="294" text-anchor="end" font-family="'Bahnschrift','DIN Alternate','Segoe UI','Microsoft YaHei',sans-serif" font-size="156" font-weight="700" fill="none" stroke="#B6FF4D" stroke-opacity="0.13" stroke-width="2" letter-spacing="-6">03</text>
+  <rect width="560" height="300" fill="url(#scan)"/>
+</g>
+<rect x="0.75" y="0.75" width="558.5" height="298.5" rx="21.25" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+<g stroke="#B6FF4D" stroke-opacity="0.62" stroke-width="1.4" stroke-linecap="round">
+  <path d="M18 42V18H42"/><path d="M542 258V282H518"/>
+</g>
+<rect x="28" y="39" width="18" height="3" rx="1.5" fill="#B6FF4D" filter="url(#glowSmall)"/>
+<text x="54" y="46" font-family="'Bahnschrift','DIN Alternate','Segoe UI','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="700" fill="#B6FF4D" letter-spacing="1.8">03 / FREE RPA</text>
+<rect x="476" y="25" width="58" height="28" rx="14" fill="#B6FF4D" fill-opacity="0.13" stroke="#B6FF4D" stroke-opacity="0.8" stroke-width="1.1"/>
+<circle cx="489" cy="39" r="2.8" fill="#B6FF4D" filter="url(#glowSmall)"><animate attributeName="opacity" values="1;0.25;1" dur="2.00s" repeatCount="indefinite"/></circle>
+<text x="498" y="43.4" font-family="'Bahnschrift','DIN Alternate','Segoe UI','Microsoft YaHei',sans-serif" font-size="11.5" font-weight="700" fill="#B6FF4D" letter-spacing="0.7">v1.7.2</text>
+<text x="28" y="94" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="32" font-weight="800" fill="url(#titleGrad)" filter="url(#titleGlow)">Free-RPA</text>
+<text x="28" y="134" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="17.5" font-weight="400" fill="#BAC5E5">免费的可视化 RPA 平台：定时任务、浏览器元素拾取，</text><text x="28" y="162" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="17.5" font-weight="400" fill="#BAC5E5">以及可独立运行、便于分发的 EXE 导出。</text>
+<rect x="28" y="182" width="86" height="30" rx="15" fill="#B6FF4D" fill-opacity="0.10" stroke="#B6FF4D" stroke-opacity="0.48" stroke-width="1"/><circle cx="42" cy="197" r="2.7" fill="#B6FF4D" filter="url(#glowSmall)"/><text x="51" y="201.5" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="12.5" font-weight="600" fill="#EDF2FF">定时任务</text><rect x="122" y="182" width="86" height="30" rx="15" fill="#B6FF4D" fill-opacity="0.10" stroke="#B6FF4D" stroke-opacity="0.48" stroke-width="1"/><circle cx="136" cy="197" r="2.7" fill="#B6FF4D" filter="url(#glowSmall)"/><text x="145" y="201.5" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="12.5" font-weight="600" fill="#EDF2FF">元素拾取</text><rect x="216" y="182" width="86" height="30" rx="15" fill="#B6FF4D" fill-opacity="0.10" stroke="#B6FF4D" stroke-opacity="0.48" stroke-width="1"/><circle cx="230" cy="197" r="2.7" fill="#B6FF4D" filter="url(#glowSmall)"/><text x="239" y="201.5" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="12.5" font-weight="600" fill="#EDF2FF">导出 EXE</text>
+<path d="M28 232H532" stroke="url(#lineGrad)" stroke-width="1"/>
+<text x="28" y="264" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="12.5" font-weight="400" fill="#8994B8">TypeScript · Electron · MIT</text>
+<text x="532" y="264" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="13.5" font-weight="700" fill="#B6FF4D" text-anchor="end" filter="url(#glowSmall)">查看项目 →</text>
+</svg>

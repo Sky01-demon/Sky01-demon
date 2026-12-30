@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" fill="none" role="img" aria-labelledby="metricsTitle metricsDesc">
+<title id="metricsTitle">实战数据霓虹 HUD：300+ RPA 自动化程序、20+ 智能体、30+ 次企业自动化辅导、4 个已合并开源 PR</title>
+<desc id="metricsDesc">300+ RPA 自动化程序独立开发与交付；20+ 智能体设计与落地；30+ 次企业自动化辅导；4 个已合并开源 PR。</desc>
+<defs>
+  <linearGradient id="tileBg" x1="0" y1="0" x2="282" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#080D1C"/><stop offset="0.55" stop-color="#070B16"/><stop offset="1" stop-color="#0A0E22"/></linearGradient>
+  <pattern id="tileDots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9FB4FF" fill-opacity="0.14"/></pattern>
+  <pattern id="tileGrid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#8798FF" stroke-opacity="0.09" stroke-width="1"/></pattern>
+  <clipPath id="tileClip"><rect width="282" height="220" rx="20"/></clipPath>
+  <filter id="glowSmall" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <linearGradient id="numGrad0" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#22F3FF"/></linearGradient><linearGradient id="tileEdge0" x1="0" y1="0" x2="282" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#22F3FF" stop-opacity="0.9"/><stop offset="0.32" stop-color="#3B82F6" stop-opacity="0.42"/><stop offset="0.75" stop-color="#27325A" stop-opacity="0.75"/><stop offset="1" stop-color="#151C38" stop-opacity="0.6"/></linearGradient><filter id="numGlow0" x="-30%" y="-40%" width="160%" height="180%">
+  <feDropShadow dx="0" dy="0" stdDeviation="7" flood-color="#22F3FF" flood-opacity="0.55"/>
+</filter><radialGradient id="tileGlow0" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(250 0) scale(200 170)"><stop stop-color="#22F3FF" stop-opacity="0.32"/><stop offset="1" stop-color="#22F3FF" stop-opacity="0"/></radialGradient><linearGradient id="numGrad1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FF4FD8"/></linearGradient><linearGradient id="tileEdge1" x1="0" y1="0" x2="282" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#FF4FD8" stop-opacity="0.9"/><stop offset="0.32" stop-color="#8B5CF6" stop-opacity="0.42"/><stop offset="0.75" stop-color="#27325A" stop-opacity="0.75"/><stop offset="1" stop-color="#151C38" stop-opacity="0.6"/></linearGradient><filter id="numGlow1" x="-30%" y="-40%" width="160%" height="180%">
+  <feDropShadow dx="0" dy="0" stdDeviation="7" flood-color="#FF4FD8" flood-opacity="0.55"/>
+</filter><radialGradient id="tileGlow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(250 0) scale(200 170)"><stop stop-color="#FF4FD8" stop-opacity="0.32"/><stop offset="1" stop-color="#FF4FD8" stop-opacity="0"/></radialGradient><linearGradient id="numGrad2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#B6FF4D"/></linearGradient><linearGradient id="tileEdge2" x1="0" y1="0" x2="282" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#B6FF4D" stop-opacity="0.9"/><stop offset="0.32" stop-color="#2EE6A6" stop-opacity="0.42"/><stop offset="0.75" stop-color="#27325A" stop-opacity="0.75"/><stop offset="1" stop-color="#151C38" stop-opacity="0.6"/></linearGradient><filter id="numGlow2" x="-30%" y="-40%" width="160%" height="180%">
+  <feDropShadow dx="0" dy="0" stdDeviation="7" flood-color="#B6FF4D" flood-opacity="0.55"/>
+</filter><radialGradient id="tileGlow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(250 0) scale(200 170)"><stop stop-color="#B6FF4D" stop-opacity="0.32"/><stop offset="1" stop-color="#B6FF4D" stop-opacity="0"/></radialGradient><linearGradient id="numGrad3" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFB347"/></linearGradient><linearGradient id="tileEdge3" x1="0" y1="0" x2="282" y2="220" gradientUnits="userSpaceOnUse"><stop stop-color="#FFB347" stop-opacity="0.9"/><stop offset="0.32" stop-color="#FF4FD8" stop-opacity="0.42"/><stop offset="0.75" stop-color="#27325A" stop-opacity="0.75"/><stop offset="1" stop-color="#151C38" stop-opacity="0.6"/></linearGradient><filter id="numGlow3" x="-30%" y="-40%" width="160%" height="180%">
+  <feDropShadow dx="0" dy="0" stdDeviation="7" flood-color="#FFB347" flood-opacity="0.55"/>
+</filter><radialGradient id="tileGlow3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(250 0) scale(200 170)"><stop stop-color="#FFB347" stop-opacity="0.32"/><stop offset="1" stop-color="#FFB347" stop-opacity="0"/></radialGradient>
+</defs>
+<g transform="translate(0,0)">
+  <rect width="282" height="220" rx="20" fill="url(#tileBg)" stroke="url(#tileEdge0)" stroke-width="1.4"/>
+  <g clip-path="url(#tileClip)">
+    <rect width="282" height="220" fill="url(#tileDots)"/>
+    <rect width="282" height="220" fill="url(#tileGlow0)"/>
+    <rect x="0" y="0" width="282" height="1.5" fill="#22F3FF" fill-opacity="0.7"/>
+  </g>
+  <g stroke="#7DF9FF" stroke-opacity="0.4" stroke-width="1.2" stroke-linecap="round">
+    <path d="M18 30V16H32"/><path d="264 190V204H250"/>
+  </g>
+  <text x="22" y="40" font-family="'Cascadia Mono','Consolas','SFMono-Regular','Menlo',monospace" font-size="11.5" font-weight="700" fill="#22F3FF" letter-spacing="1.2">01</text>
+  <text x="42" y="40" font-family="'Bahnschrift','DIN Alternate','Segoe UI','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="700" fill="#7D8BBB" letter-spacing="1.4">// AUTOMATION</text>
+  <circle cx="254" cy="34" r="3.2" fill="#22F3FF" filter="url(#glowSmall)"><animate attributeName="opacity" values="1;0.25;1" dur="1.80s" repeatCount="indefinite"/></circle>
+  <text x="22" y="126" font-family="'Bahnschrift','DIN Alternate','Segoe UI','Microsoft YaHei',sans-serif" font-size="70" font-weight="700" fill="url(#numGrad0)" filter="url(#numGlow0)" letter-spacing="-1">300+</text>
+  <text x="22" y="160" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="19" font-weight="700" fill="#F0F4FF">RPA 自动化程序</text>
+  <text x="22" y="187" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="13.5" font-weight="400" fill="#8A96BC">独立开发与交付</text>
+  <path d="M22 204H260" stroke="#1C2748" stroke-width="1"/>
+  <path d="M22 204H130" stroke="#22F3FF" stroke-width="2.5" stroke-linecap="round" filter="url(#glowSmall)"/>
+  <path d="M250 200V208M238 202V206M226 201V207" stroke="#22F3FF" stroke-opacity="0.45" stroke-width="1" stroke-linecap="round"/>
+</g><g transform="translate(306,0)">
+  <rect width="282" height="220" rx="20" fill="url(#tileBg)" stroke="url(#tileEdge1)" stroke-width="1.4"/>
+  <g clip-path="url(#tileClip)">
+    <rect width="282" height="220" fill="url(#tileDots)"/>
+    <rect width="282" height="220" fill="url(#tileGlow1)"/>
+    <rect x="0" y="0" width="282" height="1.5" fill="#FF4FD8" fill-opacity="0.7"/>
+  </g>
+  <g stroke="#7DF9FF" stroke-opacity="0.4" stroke-width="1.2" stroke-linecap="round">
+    <path d="M18 30V16H32"/><path d="264 190V204H250"/>
+  </g>
+  <text x="22" y="40" font-family="'Cascadia Mono','Consolas','SFMono-Regular','Menlo',monospace" font-size="11.5" font-weight="700" fill="#FF4FD8" letter-spacing="1.2">02</text>
+  <text x="42" y="40" font-family="'Bahnschrift','DIN Alternate','Segoe UI','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="700" fill="#7D8BBB" letter-spacing="1.4">// AGENTS</text>
+  <circle cx="254" cy="34" r="3.2" fill="#FF4FD8" filter="url(#glowSmall)"><animate attributeName="opacity" values="1;0.25;1" dur="2.15s" repeatCount="indefinite"/></circle>
+  <text x="22" y="126" font-family="'Bahnschrift','DIN Alternate','Segoe UI','Microsoft YaHei',sans-serif" font-size="70" font-weight="700" fill="url(#numGrad1)" filter="url(#numGlow1)" letter-spacing="-1">20+</text>
+  <text x="22" y="160" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="19" font-weight="700" fill="#F0F4FF">智能体设计与落地</text>
+  <text x="22" y="187" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="13.5" font-weight="400" fill="#8A96BC">数据采集 · 上架 · 客服</text>
+  <path d="M22 204H260" stroke="#1C2748" stroke-width="1"/>
+  <path d="M22 204H108" stroke="#FF4FD8" stroke-width="2.5" stroke-linecap="round" filter="url(#glowSmall)"/>
+  <path d="M250 200V208M238 202V206M226 201V207" stroke="#FF4FD8" stroke-opacity="0.45" stroke-width="1" stroke-linecap="round"/>
+</g><g transform="translate(612,0)">
+  <rect width="282" height="220" rx="20" fill="url(#tileBg)" stroke="url(#tileEdge2)" stroke-width="1.4"/>
+  <g clip-path="url(#tileClip)">
+    <rect width="282" height="220" fill="url(#tileDots)"/>
+    <rect width="282" height="220" fill="url(#tileGlow2)"/>
+    <rect x="0" y="0" width="282" height="1.5" fill="#B6FF4D" fill-opacity="0.7"/>
+  </g>
+  <g stroke="#7DF9FF" stroke-opacity="0.4" stroke-width="1.2" stroke-linecap="round">
+    <path d="M18 30V16H32"/><path d="264 190V204H250"/>
+  </g>
+  <text x="22" y="40" font-family="'Cascadia Mono','Consolas','SFMono-Regular','Menlo',monospace" font-size="11.5" font-weight="700" fill="#B6FF4D" letter-spacing="1.2">03</text>
+  <text x="42" y="40" font-family="'Bahnschrift','DIN Alternate','Segoe UI','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="700" fill="#7D8BBB" letter-spacing="1.4">// COACHING</text>
+  <circle cx="254" cy="34" r="3.2" fill="#B6FF4D" filter="url(#glowSmall)"><animate attributeName="opacity" values="1;0.25;1" dur="2.50s" repeatCount="indefinite"/></circle>
+  <text x="22" y="126" font-family="'Bahnschrift','DIN Alternate','Segoe UI','Microsoft YaHei',sans-serif" font-size="70" font-weight="700" fill="url(#numGrad2)" filter="url(#numGlow2)" letter-spacing="-1">30+</text>
+  <text x="22" y="160" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="19" font-weight="700" fill="#F0F4FF">次企业自动化辅导</text>
+  <text x="22" y="187" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="13.5" font-weight="400" fill="#8A96BC">流程诊断 · 方案 · 集成</text>
+  <path d="M22 204H260" stroke="#1C2748" stroke-width="1"/>
+  <path d="M22 204H146" stroke="#B6FF4D" stroke-width="2.5" stroke-linecap="round" filter="url(#glowSmall)"/>
+  <path d="M250 200V208M238 202V206M226 201V207" stroke="#B6FF4D" stroke-opacity="0.45" stroke-width="1" stroke-linecap="round"/>
+</g><g transform="translate(918,0)">
+  <rect width="282" height="220" rx="20" fill="url(#tileBg)" stroke="url(#tileEdge3)" stroke-width="1.4"/>
+  <g clip-path="url(#tileClip)">
+    <rect width="282" height="220" fill="url(#tileDots)"/>
+    <rect width="282" height="220" fill="url(#tileGlow3)"/>
+    <rect x="0" y="0" width="282" height="1.5" fill="#FFB347" fill-opacity="0.7"/>
+  </g>
+  <g stroke="#7DF9FF" stroke-opacity="0.4" stroke-width="1.2" stroke-linecap="round">
+    <path d="M18 30V16H32"/><path d="264 190V204H250"/>
+  </g>
+  <text x="22" y="40" font-family="'Cascadia Mono','Consolas','SFMono-Regular','Menlo',monospace" font-size="11.5" font-weight="700" fill="#FFB347" letter-spacing="1.2">04</text>
+  <text x="42" y="40" font-family="'Bahnschrift','DIN Alternate','Segoe UI','Microsoft YaHei',sans-serif" font-size="10.5" font-weight="700" fill="#7D8BBB" letter-spacing="1.4">// OPEN SOURCE</text>
+  <circle cx="254" cy="34" r="3.2" fill="#FFB347" filter="url(#glowSmall)"><animate attributeName="opacity" values="1;0.25;1" dur="2.85s" repeatCount="indefinite"/></circle>
+  <text x="22" y="126" font-family="'Bahnschrift','DIN Alternate','Segoe UI','Microsoft YaHei',sans-serif" font-size="70" font-weight="700" fill="url(#numGrad3)" filter="url(#numGlow3)" letter-spacing="-1">4</text>
+  <text x="22" y="160" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="19" font-weight="700" fill="#F0F4FF">已合并开源 PR</text>
+  <text x="22" y="187" font-family="'Segoe UI','Microsoft YaHei','PingFang SC','Noto Sans SC','Hiragino Sans GB',sans-serif" font-size="13.5" font-weight="400" fill="#8A96BC">DSH 生态 · 公开可查</text>
+  <path d="M22 204H260" stroke="#1C2748" stroke-width="1"/>
+  <path d="M22 204H94" stroke="#FFB347" stroke-width="2.5" stroke-linecap="round" filter="url(#glowSmall)"/>
+  <path d="M250 200V208M238 202V206M226 201V207" stroke="#FFB347" stroke-opacity="0.45" stroke-width="1" stroke-linecap="round"/>
+</g>
+</svg>
