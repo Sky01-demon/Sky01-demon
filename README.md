@@ -1,0 +1,97 @@
+<p align="center">
+  <a href="https://github.com/Sky01-demon">
+    <img src="assets/banner.svg" alt="Sky — RPA × Agent 自动化工程师。把重复流程，变成可靠系统。" width="100%">
+  </a>
+</p>
+
+你好，我是 **Sky**（[@Sky01-demon](https://github.com/Sky01-demon)），一名 **RPA × Agent 自动化工程师**，工程审计本科在读。  
+我喜欢把重复、琐碎、容易出错的流程，做成**稳定、可验证、可复用**的自动化系统。
+
+<p align="center">
+  <img src="assets/metrics.svg" alt="实战数据：100+ RPA 自动化程序、20+ 智能体设计与落地、30+ 次企业自动化辅导、5+ RPA 平台认证" width="100%">
+</p>
+
+## 🧭 关于我
+
+- **RPA / Agent 开发**：独立交付 **100+** 个自动化程序，设计并落地 **20+** 个智能体，做过 **30+** 次企业自动化辅导。
+- **业务场景**：银行内网、财会报税、凭证生成、Office 文档处理，以及电商 / 跨境的数据采集、商品自动上架、引流推广与智能客服。
+- **技术重心**：Python 自动化、Windows UIA 与浏览器自动化、工作流编排、FastAPI / MCP / RAG，以及本地优先的桌面 Agent。
+- **财务底子**：有审计与会计知识背景，也做过财务实习——应收账款、薪酬核算、发票与对账，并用 VBA 把单次报表处理时间缩短约 3 小时。
+- **正在寻找**：RPA / Agent 工程师机会。如果你也在做自动化，欢迎交流。
+
+> **现在**：在打磨 DictaScript 与其桌面助手，持续探索更可靠、可验证、尊重隐私的自动化与 Agent。
+
+## 🚀 代表项目
+
+<p align="center">
+  <a href="https://github.com/Sky01-demon/DictaScript"><img src="assets/project-dictascript.svg" alt="DictaScript — 本地优先的 Windows 自动化流程平台" width="48.8%"></a>
+  <a href="https://github.com/Sky01-demon/DictaScript-VoiceAssistant"><img src="assets/project-voice.svg" alt="DictaScript 语音助手 — 本地优先的 Windows 语音与文字桌面助手" width="48.8%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Sky01-demon/Free-RPA"><img src="assets/project-free-rpa.svg" alt="Free-RPA — 免费的可视化 RPA 平台" width="48.8%"></a>
+  <a href="https://sky01-demon.github.io/huoren-tujian/"><img src="assets/project-huoren.svg" alt="活人图鉴 — 由真实数据实时计算的人格图鉴" width="48.8%"></a>
+</p>
+
+<details>
+<summary>📱 文字版项目速览（移动端 / 无障碍）</summary>
+
+<br>
+
+- **[DictaScript](https://github.com/Sky01-demon/DictaScript)** `v0.9.0` · `Apache-2.0` — 本地优先的 Windows 自动化流程平台：可视化编排、桌面与浏览器自动化、AI 助手，一键导出独立机器人。
+- **[DictaScript 语音助手](https://github.com/Sky01-demon/DictaScript-VoiceAssistant)** `v1.0.4` · `Apache-2.0` — 本地优先的 Windows 语音与文字桌面助手：离线语音识别、Agent Core 与可验证的脚本回放。
+- **[Free-RPA](https://github.com/Sky01-demon/Free-RPA)** `v1.7.2` · `MIT` — 免费的可视化 RPA 平台：定时任务、浏览器元素拾取，以及可独立运行、便于分发的 EXE 导出。
+- **[活人图鉴](https://sky01-demon.github.io/huoren-tujian/)** · `MIT` — 一个“评价不写死”的人格图鉴：标签、叙事与五维雷达，全部由真实数据实时计算。
+
+</details>
+
+## 🧰 技术栈
+
+| 方向 | 常用工具与能力 |
+| --- | --- |
+| **语言** | `Python` · `JavaScript / TypeScript` · `HTML / CSS` · `SQL` · `C++（基础）` |
+| **RPA & 自动化** | `影刀 RPA` · `实在 RPA` · `金智维` · `来也` · `八爪鱼` · `Windows UIA` · `Playwright` · `Office / VBA` · `ERP / API 集成` |
+| **AI & Agent** | `FastAPI` · `MCP` · `RAG` · `Coze` · `n8n` · `Agent 工作流` |
+| **工程 & 平台** | `Tauri 2` · `Electron` · `React / Vite` · `Git` · `本地优先` · `安全与权限` |
+
+## 🏅 经历与认证
+
+**实战亮点**
+- **RPA 自动化开发** — 独立交付 100+ 个自动化程序，覆盖银行内网操作、财会报税、凭证生成、Office 文档处理等流程。
+- **智能体设计与落地** — 设计并实现 20+ 个智能体，覆盖数据采集、商品自动上架、引流推广、智能客服等电商与跨境场景。
+- **企业自动化辅导** — 30+ 次流程诊断、方案设计与系统集成辅导，帮助企业把自动化真正接进现有系统。
+
+**认证**  
+影刀 RPA 高级认证 · 实在 RPA 高级认证 · 阿里 AI 训练师高级认证 · 金智维 / 来也 / 八爪鱼 RPA 实施工程师 · 1+X 大数据财务分析 · 数据分析专业技能证书 · 会计初级职称
+
+**奖项**  
+全国大学生数智化业财融合竞赛 国家二等奖 · 全国高校国产软件应用与设计创新大赛 国家二等奖 · 一带一路暨金砖国家技能发展与技术创新大赛 国家优秀奖 · 全国高校计算机能力挑战赛 三等奖
+
+## 🌱 开源贡献
+
+除自研项目外，我也在 **DSH（DeepSeek Harness）** 生态中参与插件开发，已向社区合入 **4 个 PR**：
+
+- [dsh-enhance-silicon-based #30](https://github.com/Silicon-Based-Latent-Space/dsh-enhance-silicon-based/pull/30) — 文件夹移动后自动重连原会话
+- [dsh-enhance-silicon-based #48](https://github.com/Silicon-Based-Latent-Space/dsh-enhance-silicon-based/pull/48) — 统一插件图标为金属浮雕风格
+- [dsh-enhance-silicon-based #22](https://github.com/Silicon-Based-Latent-Space/dsh-enhance-silicon-based/pull/22) — 圣诞氛围顶边装饰带（深浅主题）
+- [dsh-wallpaper-engine #610](https://github.com/elysia395/dsh-wallpaper-engine/pull/610) — 修复视频壁纸自动恢复次数用完后仍显示播放中的问题
+
+## 🤝 找到我
+
+- 对 **RPA / Agent 自动化、桌面自动化或工作流** 有想法，欢迎在仓库提 Issue、PR，或者到 [Discussions](https://github.com/Sky01-demon/Sky01-demon/discussions) 留言。
+- 目前开放 **RPA / Agent 工程师** 机会；出于隐私考虑，公开主页不展示个人邮箱与电话，GitHub 是最推荐的联络入口。
+- 如果我的项目对你有帮助，点个 ⭐ 就是最好的鼓励。
+
+<details>
+<summary>🇬🇧 English short bio</summary>
+
+<br>
+
+Hi, I'm **Sky** — an RPA / Agent automation developer. I build reliable, local-first automation systems with Python, TypeScript and SQL. So far I have delivered 100+ RPA workflows, designed 20+ agents and coached 30+ enterprise automation sessions. I'm currently building DictaScript and contributing to the DSH ecosystem. Open to RPA / Agent engineer opportunities.
+
+</details>
+
+<p align="center">
+  <sub>把重复留给机器，把创造留给自己。</sub><br>
+  <sub>Thanks for stopping by — let's automate something.</sub>
+</p>
