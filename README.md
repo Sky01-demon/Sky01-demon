@@ -34,6 +34,10 @@
   <a href="https://sky01-demon.github.io/huoren-tujian/"><img src="assets/project-huoren.svg" alt="活人图鉴 — 由真实数据实时计算的人格图鉴" width="48.8%"></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/Silicon-Based-Latent-Space/dsh-enhance-silicon-based"><img src="assets/project-dsh-enhance.svg" alt="dsh-enhance-silicon-based — 更好的 DSH · 硅基：面向 DeepSeek Harness 的界面与功能增强插件集" width="100%"></a>
+</p>
+
 <details>
 <summary>📱 文字版作品速览（移动端 / 无障碍）</summary>
 
@@ -43,6 +47,7 @@
 - **[DictaScript 语音助手](https://github.com/Sky01-demon/DictaScript-VoiceAssistant)** `v1.0.4` · `Apache-2.0` — 本地优先的 Windows 语音与文字桌面助手：离线语音识别、Agent Core 与可验证的脚本回放。
 - **[Free-RPA](https://github.com/Sky01-demon/Free-RPA)** `v1.7.2` · `MIT` — 免费的可视化 RPA 平台：定时任务、浏览器元素拾取，以及可独立运行、便于分发的 EXE 导出。
 - **[活人图鉴](https://sky01-demon.github.io/huoren-tujian/)** · `MIT` — 一个“评价不写死”的人格图鉴：标签、叙事与五维雷达，全部由真实数据实时计算。
+- **[dsh-enhance-silicon-based](https://github.com/Silicon-Based-Latent-Space/dsh-enhance-silicon-based)** · `MIT` — 更好的 DSH · 硅基：面向 DeepSeek Harness 的界面与功能增强插件集，12 个插件；我参与开发并合入 3 个 PR。
 
 **游戏作品（灵光闪应用）**
 - **[方界星海](https://www.lingguang.com/share/FLASH_APP-21127256-4f30-44d5-8cad-269b3e48cbae11)** — 一款原创方块科幻探索游戏：采集、建造、合成燃料，驾驶飞船横跨星海。
@@ -85,7 +90,7 @@
 
 ## 🌱 开源贡献
 
-除自研项目外，我也在 **DSH（DeepSeek Harness）** 生态中参与插件开发，已向社区合入 **4 个 PR**：
+在 **DSH（DeepSeek Harness）** 生态中，我参与 [dsh-enhance-silicon-based](https://github.com/Silicon-Based-Latent-Space/dsh-enhance-silicon-based) 的开发，也在 [dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) 提交修复；以下 **4 个 PR** 均已合入上游：
 
 - [dsh-enhance-silicon-based #30](https://github.com/Silicon-Based-Latent-Space/dsh-enhance-silicon-based/pull/30) — 文件夹移动后自动重连原会话
 - [dsh-enhance-silicon-based #48](https://github.com/Silicon-Based-Latent-Space/dsh-enhance-silicon-based/pull/48) — 统一插件图标为金属浮雕风格
