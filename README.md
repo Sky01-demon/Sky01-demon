@@ -92,6 +92,24 @@
 - **智能体设计与落地** — 设计并实现 20+ 个智能体，覆盖数据采集、商品自动上架、引流推广、智能客服等电商与跨境场景。
 - **企业自动化辅导** — 30+ 次流程诊断、方案设计与系统集成辅导，帮助企业把自动化真正接进现有系统。
 
+## 🏆 影刀 RPA 成就
+
+影刀账号 **sky0612** — 已使用自动化办公 **387 天**，为人类创造了 **261.98 小时**的美好。下面这张开发者信号卡，指标与 **7×22 活动矩阵**均取自影刀成就证书。
+
+<p align="center">
+  <img src="assets/yingdao-activity-neon.svg" alt="影刀开发者信号：自动化办公 387 天、应用运行时长 261.98 小时、累计指令行数 972 条、开发应用 8 个、影刀 RPA 证书 3/3；下方为证书中的 7×22 活动矩阵" width="100%">
+</p>
+
+<p align="center">
+  <a href="assets/yingdao-achievement.png">
+    <img src="assets/yingdao-achievement.png" alt="sky0612 的影刀成就证书：已使用自动化办公 387 天，为人类创造了 261.98 小时的美好；影刀 RPA 证书 3/3，累计开发指令 972 条，开发应用 8 个。" width="68%">
+  </a>
+</p>
+
+<p align="center">
+  <sub>📜 影刀成就证书 · 点击证书可查看原图</sub>
+</p>
+
 ## 🌱 开源贡献
 
 在 **DSH（DeepSeek Harness）** 生态中，我参与 [dsh-enhance-silicon-based](https://github.com/Silicon-Based-Latent-Space/dsh-enhance-silicon-based) 的开发，也在 [dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) 提交修复；以下 **4 个 PR** 均已合入上游：
