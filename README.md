@@ -100,7 +100,7 @@
 ## 🤝 找到我
 
 - 对 **RPA / Agent 自动化、桌面自动化或工作流** 有想法，欢迎在仓库提 Issue、PR，或者到 [Discussions](https://github.com/Sky01-demon/Sky01-demon/discussions) 留言。
-- 目前开放 **RPA / Agent 工程师** 机会；出于隐私考虑，公开主页不展示个人邮箱与电话，GitHub 是最推荐的联络入口。
+- 目前开放 **RPA / Agent 工程师** 机会；欢迎在仓库提 Issue 或到 Discussions 留言，GitHub 是最推荐的联络入口。
 - 如果我的项目对你有帮助，点个 ⭐ 就是最好的鼓励。
 
 <details>
