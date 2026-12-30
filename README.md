@@ -99,8 +99,9 @@
 
 ## 🤝 找到我
 
+- 📮 **合作 / 求职联系**：[411576664@qq.com](mailto:411576664@qq.com)
 - 对 **RPA / Agent 自动化、桌面自动化或工作流** 有想法，欢迎在仓库提 Issue、PR，或者到 [Discussions](https://github.com/Sky01-demon/Sky01-demon/discussions) 留言。
-- 目前开放 **RPA / Agent 工程师** 机会；欢迎在仓库提 Issue 或到 Discussions 留言，GitHub 是最推荐的联络入口。
+- 目前开放 **RPA / Agent 工程师** 机会，欢迎邮件联系或到 Discussions 留言。
 - 如果我的项目对你有帮助，点个 ⭐ 就是最好的鼓励。
 
 <details>
@@ -108,7 +109,7 @@
 
 <br>
 
-Hi, I'm **Sky** — an RPA / Agent automation developer. I build reliable, local-first automation systems with Python, TypeScript and SQL. So far I have delivered 300+ RPA workflows, designed 20+ agents and coached 30+ enterprise automation sessions. I'm currently building DictaScript, contributing to the DSH ecosystem, and making small AI-native games with Lingguang. Open to RPA / Agent engineer opportunities.
+Hi, I'm **Sky** — an RPA / Agent automation developer. I build reliable, local-first automation systems with Python, TypeScript and SQL. So far I have delivered 300+ RPA workflows, designed 20+ agents and coached 30+ enterprise automation sessions. I'm currently building DictaScript, contributing to the DSH ecosystem, and making small AI-native games with Lingguang. Open to RPA / Agent engineer opportunities. Contact: 411576664@qq.com.
 
 </details>
 
